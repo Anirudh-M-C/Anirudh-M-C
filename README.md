@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About
 
-- 💼 Junior **Odoo developer**, building business modules with Python and PostgreSQL
+- 💼 **Odoo developer**, building business modules with Python and PostgreSQL
 - 🎓 B.Tech in **Information Technology**
 - 🌐 Web apps with **Django** and **React**
 - 📫 Reach me at **anirudhm394@gmail.com**
