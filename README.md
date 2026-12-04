@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:21262d&height=160&section=header&text=Anirudh%20M&fontSize=40&fontColor=e6edf3&fontAlignY=40&desc=Junior%20Odoo%20Developer&descSize=16&descColor=9da7b3&descAlignY=62" alt="Anirudh M" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:21262d&height=160&section=header&text=Anirudh%20M&fontSize=40&fontColor=e6edf3&fontAlignY=40&desc=20Odoo%20Developer&descSize=16&descColor=9da7b3&descAlignY=62" alt="Anirudh M" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1500&color=9DA7B3&center=true&vCenter=true&width=480&lines=Odoo+%7C+Python+%7C+PostgreSQL;Django+%7C+React+%7C+JavaScript;B.Tech+in+Information+Technology" alt="Typing intro" />
 
